@@ -9,7 +9,7 @@ runs:
   using: "composite"
   steps:
   - name: Set up Python ${{ inputs.py-ver }}
-    uses: actions/setup-python@v5
+    uses: actions/setup-python@v7
     with:
       python-version: ${{ inputs.py-ver }}
   - name: Run Python ${{ inputs.py-ver }}
